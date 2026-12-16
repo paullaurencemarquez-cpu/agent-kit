@@ -1,0 +1,36 @@
+{
+  "name": "agent-kit",
+  "version": "1.0.0",
+  "description": "Unified AI coding agent plugin combining engineering lifecycle workflows, minimal senior-dev coding rules, terse response modes, and developer tools.",
+  "author": {
+    "name": "paullaurencemarquez-cpu",
+    "url": "https://github.com/paullaurencemarquez-cpu"
+  },
+  "homepage": "https://github.com/paullaurencemarquez-cpu/agent-kit",
+  "repository": "https://github.com/paullaurencemarquez-cpu/agent-kit",
+  "license": "Apache-2.0",
+  "keywords": [
+    "agent-skills",
+    "ponytail",
+    "caveman",
+    "plugins",
+    "workflows"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Agent Kit",
+    "shortDescription": "All-in-one AI engineering kit: spec-to-ship workflows, minimal code rules, token-saving modes, and dev plugins.",
+    "longDescription": "Combines Addy Osmani's agent-skills, Dietrich Gebert's ponytail, Julius Brussee's caveman skills, and curated Cursor developer plugins into one drop-in kit for future projects.",
+    "developerName": "paullaurencemarquez-cpu",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Plan and implement this change using the right Agent Kit skills",
+      "Keep the diff minimal, verified, and concise"
+    ]
+  }
+}

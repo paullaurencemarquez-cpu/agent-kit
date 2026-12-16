@@ -1,0 +1,6 @@
+{
+  "name": "agent-kit",
+  "version": "1.0.0",
+  "description": "Unified AI coding agent kit combining agent-skills, ponytail, caveman, and curated developer plugins.",
+  "contextFileName": "GEMINI.md"
+}

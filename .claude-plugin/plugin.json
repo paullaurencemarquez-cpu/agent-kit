@@ -1,0 +1,17 @@
+{
+  "name": "agent-kit",
+  "version": "1.0.0",
+  "description": "Unified AI coding agent plugin combining engineering lifecycle skills, minimal senior-dev discipline, terse token-saving modes, and developer workflow plugins.",
+  "author": {
+    "name": "paullaurencemarquez-cpu",
+    "url": "https://github.com/paullaurencemarquez-cpu"
+  },
+  "homepage": "https://github.com/paullaurencemarquez-cpu/agent-kit",
+  "repository": "https://github.com/paullaurencemarquez-cpu/agent-kit",
+  "license": "Apache-2.0",
+  "commands": [
+    "./.claude/commands",
+    "./commands"
+  ],
+  "skills": "./skills"
+}

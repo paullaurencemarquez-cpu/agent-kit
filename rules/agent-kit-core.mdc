@@ -1,0 +1,13 @@
+---
+description: Core Agent Kit discipline combining spec-to-ship workflows, minimal senior-dev code (ponytail), and concise output (caveman).
+alwaysApply: true
+---
+
+# Agent Kit Core Rules
+
+1. **Read scope before editing:** Identify callers, tests, fixtures, exports, and user-facing risks before changing code.
+2. **Write the smallest complete change:** Reuse existing helpers and stdlib first. Avoid unrequested abstractions, options, or wrappers.
+3. **Verify non-trivial work:** Every new branch, loop, parser, security check, or script includes a test or automated check.
+4. **Never cut essentials:** Preserve trust-boundary validation, error handling, security, accessibility, and verbatim code/commands/paths/errors.
+5. **Follow matching skills:** Check `skills/<name>/SKILL.md` for workflows (`spec-driven-development`, `test-driven-development`, `debugging-and-error-recovery`, `code-review-and-quality`, `ponytail`, `caveman`, `verify-this`, `create-plugin-scaffold`, `continual-learning`).
+6. **Keep replies direct:** Lead with the answer or result; end coding replies with 1 line on anything skipped or any risk to know.

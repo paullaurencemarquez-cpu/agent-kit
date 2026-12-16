@@ -1,0 +1,32 @@
+{
+  "name": "agent-kit",
+  "displayName": "Agent Kit",
+  "version": "1.0.0",
+  "description": "Unified AI coding agent plugin combining engineering lifecycle workflows (agent-skills), minimal senior-dev discipline (ponytail), terse token-saving modes (caveman), and developer plugins (Cursor plugins).",
+  "author": {
+    "name": "paullaurencemarquez-cpu"
+  },
+  "homepage": "https://github.com/paullaurencemarquez-cpu/agent-kit",
+  "repository": "https://github.com/paullaurencemarquez-cpu/agent-kit",
+  "license": "Apache-2.0",
+  "keywords": [
+    "agent-skills",
+    "ponytail",
+    "caveman",
+    "cursor-plugin",
+    "workflows",
+    "developer-tools"
+  ],
+  "category": "developer-tools",
+  "tags": [
+    "workflows",
+    "skills",
+    "code-quality",
+    "minimalism",
+    "token-efficiency"
+  ],
+  "skills": "./skills/",
+  "rules": "./rules/",
+  "agents": "./agents/",
+  "commands": "./.claude/commands/"
+}
